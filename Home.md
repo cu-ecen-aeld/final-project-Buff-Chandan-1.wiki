@@ -2,7 +2,7 @@
 
 # Overview
 This project involves designing and implementing a prototype weather monitoring system tailored for a greenhouse farm. The system will utilize temperature and humidity sensors to continuously track the internal environment of the greenhouse. Sensor readings will be collected, accessed, and displayed, enabling effective analysis of environmental conditions within the farm.
-The SHT21 sensor would measure the temperature and the HTU21 sensor would measure the humidity from the designated atmospehere. The project is intended to be built on a Beaglebone Black board platform. And the sensors shall use I2C protocol.
+The SHT21 sensor would measure the temperature and the HTU21 sensor would measure the humidity from the designated atmosphere. The project is intended to be built on a Raspberry Pi. And the sensors shall use I2C protocol.
 
 The image for the Raspberry Pi-3B will be created with Buildroot and include necessary drivers and applications to communicate with the modules and provide methods to access the data collected.
 
