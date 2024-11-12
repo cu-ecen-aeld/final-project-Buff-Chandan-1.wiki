@@ -33,8 +33,8 @@ I intend to implement the project using the Buildroot build system.
 
 # Open Source Projects Used
 I am still exploring means and methods.
-I2C interfacing SHT21 sensor [Link](https://forums.raspberrypi.com/viewtopic.php?t=7086)
-Detect Temperature and Humidity With Raspberry Pi [Link](https://www.instructables.com/Detect-Temperature-and-Humidity-With-Raspberry-Pi-/)
+1. I2C interfacing SHT21 sensor [Link](https://forums.raspberrypi.com/viewtopic.php?t=7086) 
+2. Detect Temperature and Humidity With Raspberry Pi [Link](https://www.instructables.com/Detect-Temperature-and-Humidity-With-Raspberry-Pi-/)
 
 # Previously Discussed Content
 I may reference previous work from the course on QEMU, Buildroot system, and file systems.
