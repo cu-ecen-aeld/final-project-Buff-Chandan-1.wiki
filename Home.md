@@ -57,3 +57,6 @@ Chandan Mohanta ([chmo9786@colorado.edu](mailto:chmo9786@colorado.edu))
 
 # Schedule Page
 [Link](https://github.com/users/Buff-Chandan/projects/3/views/1)
+
+# Video Demo
+[Link](https://github.com/cu-ecen-aeld/final-project-Buff-Chandan-1/wiki/Chandan's-Final-Project-Video)
